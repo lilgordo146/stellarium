@@ -288,7 +288,7 @@ guide.mk4:
 	@echo   Make:htlatex()     >> $@
 	@echo   Make:htlatex()     >> $@
 	@echo   Make:match("html$",process)                                 >> $@
-	@echo  Make:match("html$", "tidy -m -xml -utf8 -q -i ${filename}")  >> $@
+	@echo  Make:match("html$", "tidy -m -ashtml -utf8 -q -i --tidy-mark no ${filename}")  >> $@
 	@echo end                  >> $@
 
 
