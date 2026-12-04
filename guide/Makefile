@@ -280,7 +280,7 @@ guide.mk4:
 	@echo   Make:add("texindex", "tex '\def\filename{{guide}{idx}{4dx}{ind}} \input  idxmake.4ht'") >> $@
 	@echo   Make:add("makeindex", "$makeindex ${filename}.idx -s indexstyle.ist")                   >> $@
 	@echo   local filter = require "make4ht-filter"                                                 >> $@
-	@echo   local process = filter{"cleanspan", "fixligatures", "hruletohr", "fix-links"}           >> $@
+	@echo   local process = filter{"cleanspan-nat", "fixligatures", "hruletohr", "fix-links"}       >> $@
 	@echo   Make:htlatex()     >> $@
 	@echo   Make:biber()       >> $@
 	@echo   Make:texindex()    >> $@
